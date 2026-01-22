@@ -1,0 +1,22 @@
+{
+  "name": "wallet-scanner",
+  "version": "1.0.0",
+  "description": "Ethereum HD wallet scanner for checking balances and sending tokens",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "scan": "bun run index.ts scan",
+    "send": "bun run index.ts send",
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "ethers": "^6"
+  }
+}
